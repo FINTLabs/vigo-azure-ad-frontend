@@ -11,7 +11,6 @@ const counties = [
     { value: 11, label: 'Rogaland' },
     { value: 15, label: 'Møre og Romsdal' },
     { value: 18, label: 'Nordland' },
-    { value: 30, label: 'Viken' },
     { value: 31, label: 'Østfold' },
     { value: 32, label: 'Akershus' },
     { value: 33, label: 'Buskerud' },
