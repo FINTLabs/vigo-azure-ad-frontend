@@ -45,11 +45,12 @@ const useStyles = makeStyles(theme => ({
         marginTop: 25,
         marginLeft: 10,
     },
-    vigoLogo: {
-        height: '75px',
-        marginLeft: theme.spacing(2),
-        marginRight: theme.spacing(4),
-        padding: theme.spacing(2),
+    novariLogo: {
+        flexShrink: 0,
+        marginRight: theme.spacing(3),
+        [theme.breakpoints.down('xs')]: {
+            marginRight: theme.spacing(2),
+        },
     },
     formControl: {
         margin: theme.spacing(1),
@@ -158,7 +159,7 @@ const UserContainer = () => {
         <Box>
             <AppBar position="static">
                 <Toolbar>
-                    <img src='./assets/vigo.svg' alt="Vigo logo" className={classes.vigoLogo}/>
+                    <img src='./assets/novari_logo_primaer.svg' alt="Novari logo" className={classes.novariLogo} width="140"/>
                     <Typography variant="h4" className={classes.title}>
                         Qlik Sense brukere av lokale apper
                     </Typography>
